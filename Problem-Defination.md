@@ -30,7 +30,7 @@ AUTOMATIC SORTING MACHINE
 | 4 | The machine should bear less maintenance |
 ## Problem Definition(V1.2)
 To design the automatic sorting machine which can separate the metals and non metals whose price shouldn't exceed rs 3000
-and it's weight should not be more than 4kg. and the machine should be made up of accrayllic sheet and the conveyer belt should be made up of rubber. The machine should sort the materials at minimum speed of 100gms/min and it should be user friendly
+and it's weight should not be more than 4kg. and the machine should be made up of accraylic sheet and the conveyer belt should be made up of rubber. The machine should sort the materials at minimum speed of 100gms/min and it should be user friendly
 ## Identifying the Client Functions
 | sl no | Functions |
 |-------|-----------|
